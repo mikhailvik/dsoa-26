@@ -2,12 +2,16 @@ public class Main {
 
     public static void main(String[] args) {
         System.out.println("hello");
+
+
         Car car = new Car("VW");
-        Car car2 = new Car("Alfa Romeo");
-        System.out.println(car.getName());
-        car.setName("Mazda");
-        System.out.println(car.getName());
-        System.out.println(car2.getName());
+        Bike bike = new Bike("Scott");
+
+
+        System.out.println(car.getName() + " is " + car.getVehicleType());
+        System.out.println(bike.getName() + " is " + bike.getVehicleType());
+
+
     }
 
 }
