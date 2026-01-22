@@ -10,8 +10,6 @@ public class Main {
 
         System.out.println(car.getName() + " is " + car.getVehicleType());
         System.out.println(bike.getName() + " is " + bike.getVehicleType());
-
-
     }
 
 }
