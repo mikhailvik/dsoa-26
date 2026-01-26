@@ -1,23 +1,23 @@
 abstract class Vehicle {
 
     private String name;
-    private final String vehicleType;
-    double discount = 1;
+    private String vehicleType;
+
     double price;
+    double discount = 1;
 
     public Vehicle(String name, String vehicleType) {
         this.name = name;
         this.vehicleType = vehicleType;
     }
 
-    public String soundWarning(){
+    public String soundWarning() {
         return "default sound";
     }
 
     public String getName() {
         return name;
     }
-
 
     public void setName(String name) {
         this.name = name;
@@ -26,7 +26,6 @@ abstract class Vehicle {
     public String getVehicleType() {
         return vehicleType;
     }
-
 
     public double getPrice() {
         return price*discount;
